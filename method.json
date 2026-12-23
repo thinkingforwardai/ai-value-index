@@ -1,0 +1,37 @@
+{
+  "method": "Thinking Forward AI Value Index v1.0 uses editorial assumptions for a supervised pilot at an established operator with historical records. No company supplied performance data or validated these scores. All numerical targets in the cases are illustrative. The index measures priority for investigation. It cannot predict returns or authorize deployment.",
+  "formula": "Rate each dimension from 1 to 3. Higher time-to-value ratings mean faster evidence. Replace complexity and risk with 4 minus the raw rating. For each adjusted rating subtract 1, multiply by half its percentage weight and sum. Range 0 to 100. We give financial exposure twice the weight of each operational constraint. Reuse matters less for a first pilot.",
+  "sensitivity": "A one-level change in financial impact moves the index by 15 points. Treat smaller differences cautiously. For example, 3 / 2 / 2 / 3 / 1 / 2 gives 30 + 7.5 + 7.5 + 15 + 15 + 5 = 80. Without reconciled data or approval for the intended use, pause regardless of score.",
+  "fields": [
+    "Financial impact",
+    "Implementation complexity",
+    "Data readiness",
+    "Time to value",
+    "Regulatory risk",
+    "Scalability"
+  ],
+  "weights": [
+    30,
+    15,
+    15,
+    15,
+    15,
+    10
+  ],
+  "rubric": [
+    "1 capacity only / 2 indirect margin or avoided spend / 3 direct unit cost, loss or margin exposure",
+    "1 read-only analysis / 2 joined systems or review queues / 3 live integration or critical dependencies",
+    "1 sparse labels or fragmented evidence / 2 records need reconciliation / 3 routine structured history",
+    "1 long outcome cycle / 2 one operating cycle / 3 feedback on individual transactions or batches",
+    "1 internal support / 2 sensitive records or contractual consequences / 3 regulated or safety-critical decisions",
+    "1 local design / 2 repeatable within a business unit / 3 reusable across sites with common rules"
+  ],
+  "author": "Jakub Polec",
+  "publisher": "Thinking Forward",
+  "framework": "Thinking Forward AI Value Index",
+  "version": "2027.1",
+  "author_url": "https://jakubpolec.com/",
+  "citation": "Polec, J. & Thinking Forward (2026)",
+  "source_url": "https://thinkingforward.ai/value-2027/#method",
+  "license": "CC-BY-4.0"
+}
